@@ -1,0 +1,14 @@
+# flutter_native_splash-development.yaml
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/0efe21f2-80dc-43b3-91f4-5ca05afb3c9a.png
+  branding: assets/images/New Project.png
+  color_dark: "#121212"
+  image_dark: assets/images/884c9641-ca88-4d5a-9e3e-5e821199091d.png
+  branding_dark: assets/images/New Project.png
+
+  android_12:
+    image: assets/images/0efe21f2-80dc-43b3-91f4-5ca05afb3c9a.png
+    icon_background_color: "#ffffff"
+    image_dark: assets/images/884c9641-ca88-4d5a-9e3e-5e821199091d.png
+    icon_background_color_dark: "#121212"
